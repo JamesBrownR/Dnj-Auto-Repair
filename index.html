@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DNJ Auto Repair - Expert Auto Service Lawton OK</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1a4d72, #2c5aa0);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-info {
+            text-align: right;
+        }
+
+        .phone {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #ff6b35;
+            text-decoration: none;
+            display: inline-block;
+            padding: 12px 25px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 30px;
+            margin-bottom: 0.5rem;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255,107,53,0.3);
+        }
+
+        .phone:hover {
+            background: rgba(255,107,53,0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255,107,53,0.3);
+        }
+
+        .hours {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, rgba(26,77,114,0.9), rgba(44,90,160,0.9)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600"><rect fill="%23333" width="1000" height="600"/><rect fill="%23444" x="100" y="200" width="200" height="100" rx="10"/><rect fill="%23555" x="400" y="150" width="200" height="150" rx="10"/><circle fill="%23666" cx="700" cy="200" r="50"/><rect fill="%23777" x="200" y="400" width="600" height="80" rx="40"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(255,107,53,0.1), rgba(26,77,114,0.1));
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+            color: #ffb366;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 35px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(45deg, #ff6b35, #ff8a50);
+            color: white;
+            box-shadow: 0 4px 15px rgba(255,107,53,0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid #ff6b35;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(255,107,53,0.4);
+        }
+
+        .btn-secondary:hover {
+            background: #ff6b35;
+            color: white;
+        }
+
+        .services {
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 3rem;
+            color: #1a4d72;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(45deg, #ff6b35, #ffa726);
+            border-radius: 2px;
+        }
+
+        .newsletter .section-title,
+        .reservation-section .section-title {
+            color: white;
+        }
+
+        .newsletter .section-title::after,
+        .reservation-section .section-title::after {
+            background: linear-gradient(45deg, #ffa726, #ffcc02);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 4px solid #ff6b35;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255,107,53,0.2);
+        }
+
+        .service-icon {
+            font-size: 3.5rem;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .service-card h3 {
+            color: #1a4d72;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .reservation-section {
+            background: linear-gradient(135deg, #1a4d72, #2c5aa0);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .reservation-form {
+            background: rgba(255,255,255,0.15);
+            padding: 50px;
+            border-radius: 25px;
+            max-width: 650px;
+            margin: 0 auto;
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            background: rgba(255,255,255,0.9);
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            background: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery {
+            padding: 100px 20px;
+            background: white;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .gallery-item {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05) rotate(1deg);
+            box-shadow: 0 15px 40px rgba(255,107,53,0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .reviews {
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-left: 4px solid #ff6b35;
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255,107,53,0.1);
+        }
+
+        .stars {
+            color: #ffa726;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .reviewer {
+            font-weight: bold;
+            color: #1a4d72;
+            margin-top: 20px;
+            font-size: 1.1rem;
+        }
+
+        .review-card p {
+            color: #555;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        .show-more {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .newsletter {
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #1a4d72, #2c5aa0);
+            color: white;
+        }
+
+        .newsletter-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .newsletter-text h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #ffa726;
+        }
+
+        .newsletter-text p {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        .newsletter-form-container {
+            background: rgba(255,255,255,0.15);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .newsletter-form .form-group {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 0;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 18px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .newsletter-input::placeholder {
+            color: #999;
+        }
+
+        .newsletter-btn {
+            padding: 18px 35px;
+            white-space: nowrap;
+            border-radius: 50px;
+            background: linear-gradient(45deg, #ff6b35, #ff8a50);
+        }
+
+        .location {
+            padding: 100px 20px;
+            background: white;
+        }
+
+        .location-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .location-info h3 {
+            color: #1a4d72;
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+
+        .location-info p {
+            margin-bottom: 20px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .location-info strong {
+            color: #1a4d72;
+        }
+
+        .location-info a {
+            color: #ff6b35;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .location-info a:hover {
+            text-decoration: underline;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #1a4d72, #2c5aa0);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Square Payment Integration Styles */
+        .square-payment {
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .square-payment h4 {
+            color: #ffa726;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                text-align: center;
+            }
+
+            .contact-info {
+                text-align: center;
+                margin-top: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .newsletter-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .newsletter-form .form-group {
+                flex-direction: column;
+            }
+
+            .newsletter-btn {
+                width: 100%;
+            }
+
+            .location-content {
+                grid-template-columns: 1fr;
+            }
+
+            .phone {
+                font-size: 1.2rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div>
+                <div class="logo">DNJ Auto Repair</div>
+                <div>Honest & Reliable Auto Service Since 2010</div>
+            </div>
+            <div class="contact-info">
+                <a href="tel:15802486074" class="phone">📞 (580) 248-6074</a>
+                <div class="hours">
+                    Mon-Fri: 8:30 AM - 5 PM<br>
+                    Sat: 10 AM - 2 PM • Sun: Closed
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Lawton's Trusted Auto Repair Experts</h1>
+            <p>Professional automotive repair and maintenance services. Fair pricing, honest assessments, and quality workmanship you can depend on.</p>
+            <div class="cta-buttons">
+                <a href="#reservation" class="btn btn-primary">Schedule Service</a>
+                <a href="tel:15802486074" class="btn btn-secondary">Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>General Auto Repair</h3>
+                    <p>Complete automotive repair services for all makes and models. From minor fixes to major overhauls.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Engine Repair</h3>
+                    <p>Expert engine diagnostics and repair. We handle everything from tune-ups to complete engine rebuilds.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔩</div>
+                    <h3>Brake Service</h3>
+                    <p>Professional brake inspection, repair, and replacement. Your safety is our top priority.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Transmission Service</h3>
+                    <p>Complete transmission repair and maintenance services to keep your vehicle running smoothly.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>Diagnostics</h3>
+                    <p>Advanced diagnostic equipment to quickly identify and resolve vehicle issues accurately.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Preventive Maintenance</h3>
+                    <p>Regular maintenance services to prevent costly repairs and extend your vehicle's life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="reservation-section">
+        <div class="container">
+            <h2 class="section-title">Schedule Your Service</h2>
+            <div class="reservation-form">
+                <p style="margin-bottom: 30px;">Book your auto repair appointment. We'll contact you to confirm your booking and provide an estimate.</p>
+                <form id="appointmentForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="vehicle">Vehicle (Year, Make, Model)</label>
+                        <input type="text" id="vehicle" name="vehicle" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Needed</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="engine-repair">Engine Repair</option>
+                            <option value="brake-service">Brake Service</option>
+                            <option value="transmission">Transmission Service</option>
+                            <option value="oil-change">Oil Change</option>
+                            <option value="diagnostics">Vehicle Diagnostics</option>
+                            <option value="maintenance">General Maintenance</option>
+                            <option value="other">Other (describe below)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="preferred-date">Preferred Date</label>
+                        <input type="date" id="preferred-date" name="preferred-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="preferred-time">Preferred Time</label>
+                        <select id="preferred-time" name="preferred-time" required>
+                            <option value="">Select time</option>
+                            <option value="morning">Morning (8:30-11:30 AM)</option>
+                            <option value="midday">Midday (11:30 AM-2:30 PM)</option>
+                            <option value="afternoon">Afternoon (2:30-5:00 PM)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Problem Description</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Describe the issue you're experiencing or service needed..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Schedule Service</button>
+                </form>
+                
+                <!-- Square Payment Integration Area -->
+                <div class="square-payment">
+                    <h4>Secure Payment Options Available</h4>
+                    <p style="font-size: 0.9rem; opacity: 0.8;">We accept all major credit cards and digital payments for your convenience.</p>
+                    <!-- Replace YOUR_LOCATION_ID with actual Square location ID -->
+                    <div id="square-payment-form" data-location-id="YOUR_LOCATION_ID"></div>
+                </div>
+                
+                <p style="margin-top: 25px; font-size: 0.9rem; opacity: 0.8;">
+                    Prefer to call? <a href="tel:15802486074" style="color: #ffa726;">Call (580) 248-6074</a> to speak with Jim directly.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Shop & Work</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://raw.githubusercontent.com/JamesBrownR/Dnj-Auto-Repair/main/shop1.jpg" alt="DNJ Auto Repair Shop" onerror="this.src='https://images.unsplash.com/photo-1632823469621-700faba35a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://raw.githubusercontent.com/JamesBrownR/Dnj-Auto-Repair/main/shop2.jpg" alt="Professional Auto Service" onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://raw.githubusercontent.com/JamesBrownR/Dnj-Auto-Repair/main/shop3.jpg" alt="Engine Repair Service" onerror="this.src='https://images.unsplash.com/photo-1615906655593-ad0386982a0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://raw.githubusercontent.com/JamesBrownR/Dnj-Auto-Repair/main/shop4.jpg" alt="Quality Workmanship" onerror="this.src='https://images.unsplash.com/photo-1609521263047-f8f205293f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://raw.githubusercontent.com/JamesBrownR/Dnj-Auto-Repair/main/shop5.jpg" alt="Modern Equipment" onerror="this.src='https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://raw.githubusercontent.com/JamesBrownR/Dnj-Auto-Repair/main/shop6.jpg" alt="Expert Team" onerror="this.src='https://images.unsplash.com/photo-1593526492054-c57b632bed22?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                </div>
+                <div class="gallery-item hidden" id="gallery7">
+                    <img src="https://raw.githubusercontent.com/JamesBrownR/Dnj-Auto-Repair/main/shop7.jpg" alt="Professional Service Bay" onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'">
+                </div>
+            </div>
+            <div class="show-more">
+                <button class="btn btn-primary" onclick="showMoreGallery()">Show More Photos</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>Never taking my car anywhere else. They always do a great job. My aunt has been coming here since it was Steve's Auto, and I've only heard good things. Yes, customer service is a little rough but Jim is really a genuine person, and knows what he is doing. He didn't cheat me, he talked me through the process, materials, and cost. Will definitely be back!!</p>
+                    <div class="reviewer">- Tasia Anderson</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>I have went to him 3 times now and he's always been wonderful. Professional, sticks to what he says and I have never had an issue with his results. The only local mechanic I go to and trust 😤✨️</p>
+                    <div class="reviewer">- Ode Cas</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>These guys are true professionals. I dropped the car off to be checked for a brake job. I knew beforehand exactly what needed to be done now and what could wait. As a budget minded person, that was very important to me. I was able to have rear brakes done first, then the front brakes later. They were able to get me in and out in one day. The price was very reasonable. I would recommend this shop to any of my friends or family. Thanks DNJ Auto. I'll be back.</p>
+                    <div class="reviewer">- Randy Bradley</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>We are from Michigan and drove down to Oklahoma to watch our daughter graduate basic training and our car broke down. Even after waiting to get it to the shop, three hours later they still took us in. By 11 AM the next morning he had my car up and running. I am so pleased with the service we received. They were very pleasant to work with. Highly recommend.</p>
+                    <div class="reviewer">- Crystal Melka</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>I overheard a conversation between the two mechanics about pricing a vehicle repair. They did not realize I was right there. They both were coming up with strategies to make it cheaper for the client. Very impressed. Yes he does not have the greatest attitude but he doesent need to be nice to me he needs to be honest and good at what he does. Which he is. So, if you want a mom and pop with an honest mechanic come here but if you want someone to stroke your ego and charge you crazy prices go somewhere else. Treat them with respect and they will do the same.</p>
+                    <div class="reviewer">- Abijah Carollan</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>We had to have some major work done on our car. The folks at DNJ gave us a reasonable and reliable assessment on what could be needed. When the found the issues needing correcting they let us know what was needed and their best estimate on costs at the time. Parts were still dependent on the supply chain. The end result was quality work for what I consider a very fair price and it was done quickly. I will continue to use their services and would say anyone needing auto repair work done should talk to these guys!</p>
+                    <div class="reviewer">- Steve Cox</div>
+                </div>
+
+                <!-- Hidden reviews -->
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>Had some minor work needing to be done. Got a quote and agreed to the work. When I came to pick up the car it was almost $100 less than they had quoted. They do fantastic work and it's fast as well. Ken and the boys will absolutely take great care of you. Fair and honest. Highly recommend.</p>
+                    <div class="reviewer">- James Stanley</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>I had to get a water pump replaced and this shop exceeded all expectations. The mechanic was clear and concise about what to expect with timelines as well as cost. I would absolutely recommend this place to my friends and family. I'm not sure why anyone would give a negative review, it's conveniently located right outside the gate and not to mention the work completed was efficient and effective.</p>
+                    <div class="reviewer">- A.A. Langwell</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>Over the last few years I have brought my vehicles in for repair and have never had any issues. I recently went into DnJ because autozone recommend I go there to help add coolant to my vehicle because they were unable to reach where they needed. The man I spoke with at DnJ was clearly annoyed with my presence and clearly didnt want to help. He did take a quick look at my vehicle, but had an overall bad attitude. He said I probably had several things wrong with my vehicle and that I needed to have it checked at a later date without asking when to schedule an appointment to have it looked at. I unfortunately will not be returning or recommending. I suggest working on customer service skills. Would also recommend that autozone mention a different business for customers who need a helping hand.</p>
+                    <div class="reviewer">- Marlene Wicker</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>took my lincoln in for the a/c compressor and when I got my car back the door panel was broken and my window switch and lock switch were just hanging there, it didn't have an oil leak when I brought it in, but it does now. .. he did fix the issue but created more issues .. I wouldn't recommend this shop. especially if you own a Lincoln</p>
+                    <div class="reviewer">- Tank Mathieu</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>LIFE SAVERS!!!! Our Honda Odyssey needed a new timing belt the week of Christmas and they got it done a day before they said it would be done! Great customer service, super quick turn around time, and reliable work. We will definitely be repeat customers.</p>
+                    <div class="reviewer">- Amanda Jara</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>They have always done an awesome job on our vehicles. The price is always right and they always go above and beyond. Recommend this place to anyone.</p>
+                    <div class="reviewer">- Shawn Bryant</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>Their was a list of things wrong with the vehicle after initial diagnostic radiator issues and much more and needed a tune up. D n j auto helped me get the insurance on board and they were very fast and proficient to get the work done they go above and beyond at a fair price</p>
+                    <div class="reviewer">- young bezzel</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p></p>
+                    <div class="reviewer">- John Smith</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p></p>
+                    <div class="reviewer">- Sarah Johnson</div>
+                </div>
+                <div class="review-card hidden review-more">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p></p>
+                    <div class="reviewer">- Mike Davis</div>
+                </div>
+            </div>
+            <div class="show-more">
+                <button class="btn btn-primary" onclick="showMoreReviews()">Show More Reviews</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2 class="section-title">Stay Connected</h2>
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3>Get Service Updates & Special Offers</h3>
+                    <p>Subscribe to receive maintenance reminders, service specials, and automotive tips. Stay informed about our latest services and promotions.</p>
+                </div>
+                <div class="newsletter-form-container">
+                    <form action="https://gmail.us12.list-manage.com/subscribe/post?u=55b8a8dfdd77086d0dddbf347&amp;id=f0d21f4828&amp;f_id=003f80e3f0" method="post" id="newsletter-form" class="newsletter-form" target="_blank">
+                        <div class="form-group">
+                            <input type="email" name="EMAIL" class="newsletter-input" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                        </div>
+                        <div id="newsletter-response" style="display: none;"></div>
+                        <!-- Honeypot field -->
+                        <div style="position: absolute; left: -5000px;" aria-hidden="true">
+                            <input type="text" name="b_55b8a8dfdd77086d0dddbf347_f0d21f4828" tabindex="-1" value="">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="location">
+        <div class="container">
+            <h2 class="section-title">Visit Our Shop</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>Convenient Location</h3>
+                    <p><strong>Address:</strong><br>2403 NW Sheridan Rd<br>Lawton, OK 73505</p>
+                    
+                    <p><strong>Phone:</strong><br><a href="tel:15802486074">(580) 248-6074</a></p>
+                    
+                    <p><strong>Hours:</strong><br>
+                    Monday - Friday: 8:30 AM - 5:00 PM<br>
+                    Saturday: 10:00 AM - 2:00 PM<br>
+                    Sunday: Closed</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <a href="https://www.google.com/maps/place/Dnj+Auto+Repair/@34.6328332,-98.4222186,13z/data=!4m12!1m2!2m1!1soklahoma+lawton+auto+repair!3m8!1s0x87ad1fbcc04e73ef:0x734537536572ab1e!8m2!3d34.6327918!4d-98.4219419!9m1!1b1!15sChtva2xhaG9tYSBsYXd0b24gYXV0byByZXBhaXJaHSIbb2tsYWhvbWEgbGF3dG9uIGF1dG8gcmVwYWlykgEQYXV0b19yZXBhaXJfc2hvcJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOQ01EZHlNbWQzUlJBQqoBcgoHL20vMGs0awoIL20vMDVtcGgKCC9tLzB6NTNrEAEqDyILYXV0byByZXBhaXIoADIfEAEiG0Lyk6AxiIqJR-_GGffs9EmhSFIgYn7lvVEFizIfEAIiG29rbGFob21hIGxhd3RvbiBhdXRvIHJlcGFpcuABAPoBBQiPARBI!16s%2Fg%2F11fnb48xcj?entry=ttu&g_ep=EgoyMDI1MDczMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-primary">Get Directions</a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3248.324456!2d-98.4222186!3d34.6328332!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87ad1fbcc04e73ef%3A0x734537536572ab1e!2sDnj%20Auto%20Repair!5e0!3m2!1sen!2sus!4v1635789012345!5m2!1sen!2sus" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 DNJ Auto Repair. All rights reserved.</p>
+            <p>Professional automotive repair services serving Lawton and surrounding areas.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handler
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Create mailto link with appointment details
+            const subject = encodeURIComponent('Service Appointment Request - ' + data.service);
+            const body = encodeURIComponent(
+                `New service appointment request:
+                
+Name: ${data.name}
+Phone: ${data.phone}
+Email: ${data.email}
+Vehicle: ${data.vehicle}
+Service: ${data.service}
+Preferred Date: ${data['preferred-date']}
+Preferred Time: ${data['preferred-time']}
+Problem Description: ${data.message}
+
+Please contact me to confirm this appointment and provide an estimate.`
+            );
+            
+            alert('Thank you for your service request! We will contact you within 24 hours to confirm your appointment and provide an estimate. For immediate assistance, please call (580) 248-6074.');
+            
+            // Send email notification
+            window.location.href = `mailto:jim@dnjautorepair.com?subject=${subject}&body=${body}`;
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Show more reviews functionality
+        function showMoreReviews() {
+            const hiddenReviews = document.querySelectorAll('.review-more');
+            const button = event.target;
+            
+            if (button.textContent === 'Show More Reviews') {
+                hiddenReviews.forEach(review => {
+                    review.classList.remove('hidden');
+                });
+                button.textContent = 'Show Less Reviews';
+            } else {
+                hiddenReviews.forEach(review => {
+                    review.classList.add('hidden');
+                });
+                button.textContent = 'Show More Reviews';
+            }
+        }
+
+        // Show more gallery functionality
+        function showMoreGallery() {
+            const hiddenItems = document.querySelectorAll('#gallery7');
+            const button = event.target;
+            
+            if (button.textContent === 'Show More Photos') {
+                hiddenItems.forEach(item => {
+                    item.classList.remove('hidden');
+                });
+                button.textContent = 'Show Less Photos';
+            } else {
+                hiddenItems.forEach(item => {
+                    item.classList.add('hidden');
+                });
+                button.textContent = 'Show More Photos';
+            }
+        }
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Set minimum date for appointment booking (today)
+        document.addEventListener('DOMContentLoaded', function() {
+            const dateInput = document.getElementById('preferred-date');
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            dateInput.min = tomorrow.toISOString().split('T')[0];
+        });
+
+        // Call tracking for mobile users
+        document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+            link.addEventListener('click', function() {
+                // Track phone calls for analytics
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'phone_call', {
+                        event_category: 'engagement',
+                        event_label: 'header_phone'
+                    });
+                }
+            });
+        });
+
+        // Add loading state to appointment form
+        document.getElementById('appointmentForm').addEventListener('submit', function() {
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Scheduling...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 3000);
+        });
+
+        // Square Payment Integration
+        // Replace YOUR_LOCATION_ID with your actual Square location ID
+        // This is where you would initialize Square payment form
+        // Example: Square.payments(SQUARE_APPLICATION_ID).payments(SQUARE_LOCATION_ID);
+    </script>
+
+    <!-- Google Analytics (replace with your tracking ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_TRACKING_ID');
+    </script>
+</body>
+</html>
